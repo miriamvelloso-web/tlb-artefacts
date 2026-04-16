@@ -1,0 +1,68 @@
+## Replace MFO with Best Sellers Swimlane on Home Screen (UAE)
+
+**Status:** Live Experiment (50:50 split) — Launched 09 April 2026, Week 1 data as of 13 April 2026
+**Markets:** UAE
+
+---
+
+### What
+A Best Sellers swimlane on the UAE Home Screen surfaces premium, discounted items (30%+ off) from top-tier vendors (AAA, A, B ratings), built on the existing Ramadan technical framework to accelerate delivery with no new development cycles required.
+
+### Why
+Users lack visibility into high-quality discounted supply at key moments in their journey, limiting order frequency and reinforcing a perception that the platform is unaffordable. The hypothesis: exposing desirable, heavily discounted bestseller items from top vendors in a high-traffic placement will increase incentivised item orders and drive repeat purchasing habits, contributing to Q2 Affordability goals and sustainable topline growth.
+
+---
+
+### Results
+
+| Signal | Result | Context |
+|---|---|---|
+| CTR | **6.4%** | Strong, but trending downward — likely novelty effect |
+| Add-to-Cart Rate | **1%** | Poor |
+| Conversion Rate | **0.25%** | Poor |
+| Item Food Savings per User | **-0.27%** | Cart shock diluting perceived savings |
+| Display Revenue | **Down 5%+** | Flagged for discussion at 1AP weekly standup |
+| Ad NCR | ↑ Up | Positive signal |
+| CPC | Stable | Slot and vendor range holding |
+| Overall Platform Orders & GMV | ↓ Down | Negative platform-level impact |
+| Bestseller Item Orders | ↑ Up | Core goal metric moving in right direction |
+
+**vs. MFO Comparison (Critical Context):**
+- MFO delivered **2× better ATC and CVR** at similar CTR levels
+- MFO offers full meal bundles — one purchase completes the transaction (terminal flow is by design)
+- Best Sellers items are not a complete meal — users must add more items, creating friction and basket-building difficulty
+- MFO's flow is structurally better suited to conversion; the Best Sellers swimlane replicates the terminal journey without the bundle logic that makes it work
+
+---
+
+### Key Takeaway
+The Best Sellers swimlane is generating curiosity clicks but failing to convert — the core problem is that individual discounted items don't solve a meal occasion the way MFO bundles do, making the terminal journey a liability rather than an asset.
+
+---
+
+### Learnings
+- **High CTR ≠ intent:** 6.4% CTR with 0.25% CVR signals curiosity-driven clicks, not purchase motivation — possibly amplified by novelty and time-of-day irrelevance
+- **The terminal journey model doesn't transfer:** MFO's strength is the complete bundle; applying the same flow to individual items creates basket-building friction and cart abandonment
+- **Cart shock is real:** Despite discounts, item-level savings per user are down (-0.27%), suggesting the basket composition effect is eroding the affordability narrative
+- **Swimlane/collection synchronisation gap:** The swimlane and collection are not in sync, and BS collection tracking has missing item data — results may be understated or distorted
+- **Display Revenue impact is significant:** A 5%+ ranking drop in Display Revenue has been flagged as a concern requiring cross-team discussion
+- **Ad NCR uplift and CPC stability** are genuine bright spots — vendor range and slot quality are holding
+
+---
+
+### Risks
+- **Novelty decay:** CTR is already trending downward in Week 1; without structural improvement, engagement may fall further as the novelty effect fades
+- **Platform-level cannibalization:** Overall orders and GMV are down — the swimlane may be displacing higher-value journeys rather than incrementally growing them
+- **Display Revenue degradation:** A 5%+ drop flagged by Samir Ahmed warrants urgent investigation before the experiment scales
+- **Incomplete tracking:** Missing item-level tracking on the BS collection means current data may not fully reflect performance, creating decision risk
+- **Affordability perception backfire:** Cart shock reducing savings per user risks undermining the very affordability message the feature is designed to deliver
+
+---
+
+### Next Steps
+- **Wednesday (Week 1 check-in):** Full data review with the team
+- **Slice 1 of 2:** Swimlane scalability enhancements — in progress
+- **Implement missing tracking** on BS collection to ensure complete item-level data
+- **Review and prioritise UX opportunities** to address conversion drop-off and basket-building friction
+- **1AP Weekly Standup:** Discuss Display Revenue ranking impact with broader team (flagged by Samir Ahmed)
+- Assess whether swimlane/collection synchronisation can be resolved before further scaling decisions are made
